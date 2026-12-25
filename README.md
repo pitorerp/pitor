@@ -25,7 +25,7 @@ In <b>Kurdish (Sorani, Kurmanji, Badini)</b>, <b>Arabic</b>, <b>English</b> and 
 
 Pitor is an online ERP system. One sale takes the goods out of stock, writes the accounting entry and updates the reports, so nobody types anything twice. You use only the apps you need and add more when you grow.
 
-It is made for businesses in Kurdistan, Iraq and the Middle East: every page works in your language (right-to-left too), prices are in **dinar and dollar**, and you can pay with **FIB, ZainCash, Qi Card or FastPay**.
+It is made for businesses in Kurdistan and the Middle East: every page works in your language (right-to-left too), prices are in **dinar and dollar**, and you can pay with **FIB, ZainCash, Qi Card or FastPay**.
 
 - ✅ 5 days free trial, no card needed
 - ✅ 1 user free, always
